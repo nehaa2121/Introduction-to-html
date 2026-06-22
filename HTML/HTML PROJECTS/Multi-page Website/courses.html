@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Courses</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+    <h1>Courses</h1>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="timetable.html">Timetable</a>
+    <a href="library.html">Library</a>
+    <a href="profile.html">Profile</a>
+    <a href="contact.html">Contact</a>
+    <br><br><hr><br>
+
+    <table border="1">
+        <tr><th>Course ID</th><th>Course Name</th><th>Duration</th><th>Fees</th><th>Level</th></tr>
+        <tr><td>C101</td><td>BCA</td><td>4hrs</td><td>60000</td><td>Beginner</td></tr>
+        <tr><td>C102</td><td>Web Development</td><td>5hrs</td><td>58000</td><td>Intermediate</td></tr>
+        <tr><td>C103</td><td>Data Science</td><td>5hrs</td><td>70000</td><td>Intermediate</td></tr>
+        <tr><td>C104</td><td>Python Programming</td><td>3hrs</td><td>30000</td><td>Beginner</td></tr>
+        <tr><td>C105</td><td>AI Basics</td><td>3hrs</td><td>50000</td><td>Beginner</td></tr>
+    </table>
+    <br><br><hr><br><br>
+    <h2>Course Categories</h2>
+    <ul>
+        <li>Computer Science</li>
+        <li>Web Development</li>
+        <li>Data Science</li>
+        <li>Artificial Intelligent</li>
+    </ul>
+    <br><br><hr><br><br>
+    <h2>Course Enrollment Form</h2>
+    <form>
+        <label>Student Name:</label>
+        <input type="text" name="name"><br><br>
+        <label>Email:</label>
+        <input type="email" name="email"><br><br>
+        <label>Select Course</label>
+        <select>
+            <option>Select</option>
+            <option value="BCA">BCA</option>
+            <option value="AI">AI</option>
+            <option value="DS">Data Science</option>
+            <option value="CS">Computer Science</option>
+            <option value="python">Python</option>
+        </select><br><br>
+        <input type="submit" value="Submit Button">
+    </form>
+    </body>
+</html>
